@@ -11,7 +11,7 @@ App Streamlit do laboratório para ML preditivo em saúde com dados do DataSUS. 
 
 ### EM PROGRESSO (parado aqui, para retomar)
 - [ ] **A preencher pelo Fabiano** (Linear, time LAB): nada em andamento registrado no repositório.
-  - **Como retomar:** `cd ~/Projetos/lab-ai-prediction && git log --oneline | head` e `pytest -m "not network" -q`
+  - **Como retomar:** na raiz do repositório, `git log --oneline | head` e `pytest -m "not network" -q`
 
 ### PROXIMOS PASSOS NA ORDEM
 - [ ] **A definir com o Fabiano**: sem item aberto registrado no repositório.
